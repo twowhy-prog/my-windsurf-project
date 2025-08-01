@@ -47,6 +47,12 @@ function setupEventListeners() {
         loginForm.addEventListener('submit', handleLogin);
     }
     
+    // 로그아웃 버튼
+    const logoutBtn = document.getElementById('logoutBtn');
+    if (logoutBtn) {
+        logoutBtn.addEventListener('click', logout);
+    }
+    
     // 차량 폼
     const vehicleForm = document.getElementById('vehicleForm');
     if (vehicleForm) {
